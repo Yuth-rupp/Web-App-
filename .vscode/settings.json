@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
   "python-envs.defaultEnvManager": "ms-python.python:system"
+=======
+  "git.ignoreLimitWarning": true
+>>>>>>> 7a02f783d3fe0f23cb14845a5809c06075a89712
 }
